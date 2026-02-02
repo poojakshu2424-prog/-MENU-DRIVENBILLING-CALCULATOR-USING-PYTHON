@@ -1,0 +1,77 @@
+The Menu Driven Billing Calculator is a simple Python-based mini project designed to perform basic billing and arithmetic operations. It allows users to calculate item costs, apply discounts, manage quantities, and view the total bill amount using a menu-driven approach.
+
+This project is ideal for beginners to understand Python fundamentals such as input/output, operators, loops, and conditional statements.
+
+ Objectives
+
+Perform basic billing calculations
+
+Implement menu-driven programming
+
+Understand Python operators
+
+Practice input and output handling
+
+Apply loops and conditional statements
+
+ Tools & Technologies
+
+Programming Language: Python 3
+
+IDE: VS Code / Python IDLE
+
+Problem Statement
+
+To design and implement a menu-driven billing calculator that allows the user to perform arithmetic operations such as:
+
+Addition of item costs
+
+Subtraction of discounts
+
+Multiplication for quantity calculation
+
+Division of amounts
+
+Viewing total bill amount
+
+Exiting the program
+
+ Features
+
+User-friendly menu options
+
+Dynamic bill amount updates
+
+Simple and readable code
+
+Suitable for academic mini projects
+
+ Algorithm
+
+Initialize total bill amount
+
+Display the billing menu
+
+Read the user’s choice
+
+Add item cost if selected
+
+Subtract discount if selected
+
+Multiply price by quantity if selected
+
+Divide amount if selected
+
+Display updated bill amount
+
+Repeat until the user chooses exit
+
+ 
+
+ Result
+
+The menu-driven billing calculator successfully performs arithmetic operations and displays the updated total bill amount accurately.
+
+Conclusion
+
+This project demonstrates how Python can be used to build a simple billing system using fundamental programming concepts. It serves as a strong foundation for beginners learning Python and menu-driven applications.
